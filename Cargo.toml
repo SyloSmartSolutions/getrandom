@@ -31,7 +31,7 @@ std = []
 #
 # The only exception to this rule: if your crate already unconditionally depends on `wasm-bindgen`
 # or `js-sys` on "unknown" WASM targets then it's acceptable to enable this feature unconditionally.
-wasm_js = ["dep:wasm-bindgen", "dep:js-sys"]
+wasm_js = []
 
 # Provide SysRng over rand_core
 sys_rng = ["dep:rand_core"]
